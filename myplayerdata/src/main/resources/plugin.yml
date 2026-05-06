@@ -1,0 +1,8 @@
+name: MyPlayerData
+version: '${version}'
+
+main: cn.dawnstring.myplayerdata.MyPlayerData
+api-version: '26.1.2'
+load: STARTUP
+
+authors: [DawnString]

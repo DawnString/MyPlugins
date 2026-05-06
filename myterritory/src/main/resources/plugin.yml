@@ -1,0 +1,15 @@
+name: MyTerritory
+version: '${version}'
+
+main: cn.dawnstring.myterritory.MyTerritory
+api-version: '26.1.2'
+load: POSTWORLD
+depend: [MyPlayerData]
+
+authors: [DawnString]
+
+commands:
+  myterritory:
+    description: MyTerritory main command
+    usage: /myterritory <help|chunk|group>
+    aliases: [mt]

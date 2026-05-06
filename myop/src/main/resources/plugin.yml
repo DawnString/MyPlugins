@@ -1,0 +1,15 @@
+name: MyOp
+version: '${version}'
+
+main: cn.dawnstring.myop.MyOp
+api-version: '26.1.2'
+load: POSTWORLD
+depend: [MyPlayerData]
+
+authors: [DawnString]
+
+commands:
+  myop:
+    description: MyOp permission command
+    usage: /myop <set|get|list>
+    aliases: [mop]
