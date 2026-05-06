@@ -1,0 +1,17 @@
+# MyPlayerData Configuration
+
+# Data storage settings
+storage:
+  # Auto-save interval in seconds (0 to disable)
+  auto-save-interval: 300
+  
+  # Enable debug logging
+  debug: false
+
+# Player data settings
+player-data:
+  # Automatically create player data on join
+  auto-create: true
+  
+  # Update player name on join if changed
+  update-name: true
